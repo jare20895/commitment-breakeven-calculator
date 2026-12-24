@@ -1,0 +1,112 @@
+{
+  "currency": "USD",
+  "options": [
+    {
+      "breakeven_percent": "61.0",
+      "commit_hourly": "0",
+      "on_demand_hourly": "1.00",
+      "option": "3y-all-upfront",
+      "scenarios": [
+        {
+          "commitment_total": "16030.80",
+          "months_to_breakeven": null,
+          "net_saving": "-262.80",
+          "on_demand_total": "15768.00",
+          "saving_percent": "-1.7",
+          "scenario": "flat 0.6"
+        },
+        {
+          "commitment_total": "16030.80",
+          "months_to_breakeven": null,
+          "net_saving": "-262.80",
+          "on_demand_total": "15768.00",
+          "saving_percent": "-1.7",
+          "scenario": "declining 0.9 to 0.3"
+        },
+        {
+          "commitment_total": "16030.80",
+          "months_to_breakeven": null,
+          "net_saving": "-262.80",
+          "on_demand_total": "15768.00",
+          "saving_percent": "-1.7",
+          "scenario": "growing 0.3 to 0.9"
+        }
+      ],
+      "term_months": 36,
+      "upfront": "16030.80"
+    },
+    {
+      "breakeven_percent": "64.8",
+      "commit_hourly": "0.42",
+      "on_demand_hourly": "1.00",
+      "option": "1y-partial-upfront",
+      "scenarios": [
+        {
+          "commitment_total": "5679.20",
+          "months_to_breakeven": null,
+          "net_saving": "-423.20",
+          "on_demand_total": "5256.00",
+          "saving_percent": "-8.1",
+          "scenario": "flat 0.6"
+        },
+        {
+          "commitment_total": "5679.20",
+          "months_to_breakeven": null,
+          "net_saving": "-423.20",
+          "on_demand_total": "5256.00",
+          "saving_percent": "-8.1",
+          "scenario": "declining 0.9 to 0.3"
+        },
+        {
+          "commitment_total": "5679.20",
+          "months_to_breakeven": null,
+          "net_saving": "-423.20",
+          "on_demand_total": "5256.00",
+          "saving_percent": "-8.1",
+          "scenario": "growing 0.3 to 0.9"
+        }
+      ],
+      "term_months": 12,
+      "upfront": "2000.00"
+    },
+    {
+      "breakeven_percent": "38.0",
+      "commit_hourly": "0.38",
+      "on_demand_hourly": "1.00",
+      "option": "3y-no-upfront",
+      "scenarios": [
+        {
+          "commitment_total": "9986.40",
+          "months_to_breakeven": 1,
+          "net_saving": "5781.60",
+          "on_demand_total": "15768.00",
+          "saving_percent": "36.7",
+          "scenario": "flat 0.6"
+        },
+        {
+          "commitment_total": "9986.40",
+          "months_to_breakeven": 1,
+          "net_saving": "5781.60",
+          "on_demand_total": "15768.00",
+          "saving_percent": "36.7",
+          "scenario": "declining 0.9 to 0.3"
+        },
+        {
+          "commitment_total": "9986.40",
+          "months_to_breakeven": 11,
+          "net_saving": "5781.60",
+          "on_demand_total": "15768.00",
+          "saving_percent": "36.7",
+          "scenario": "growing 0.3 to 0.9"
+        }
+      ],
+      "term_months": 36,
+      "upfront": "0.00"
+    }
+  ],
+  "scenarios": [
+    "flat 0.6",
+    "declining 0.9 to 0.3",
+    "growing 0.3 to 0.9"
+  ]
+}

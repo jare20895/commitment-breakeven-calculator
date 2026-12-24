@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: commitment-breakeven-calculator
+abstract: "Calculate breakeven utilization and savings for reserved capacity and savings-plan style commitments."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/commitment-breakeven-calculator

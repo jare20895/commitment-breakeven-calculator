@@ -1,0 +1,4 @@
+option,on_demand_hourly,commit_hourly,upfront,term_months,currency
+3y-all-upfront,1.00,0,16030.80,36,USD
+1y-partial-upfront,1.00,0.42,2000.00,12,USD
+3y-no-upfront,1.00,0.38,0,36,USD
